@@ -1,0 +1,15 @@
+streamlit==1.35.0
+pandas
+numpy
+faker
+python-dotenv
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-core==0.1.52
+langchain-google-genai==1.0.3
+langchain-experimental==0.0.58
+tabulate
+plotly
+matplotlib
+openpyxl
+graphviz

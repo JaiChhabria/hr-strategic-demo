@@ -1,0 +1,61 @@
+Role,Level,Department,Base_NA,Base_EMEA,Base_APAC
+Software Engineer,Junior,Engineering,72000,61200,43200
+Software Engineer,Mid,Engineering,90000,76500,54000
+Software Engineer,Senior,Engineering,117000,99450,70200
+Software Engineer,Principal,Engineering,144000,122400,86400
+Software Engineer,Director,Engineering,180000,153000,108000
+Data Scientist,Junior,Engineering,72000,61200,43200
+Data Scientist,Mid,Engineering,90000,76500,54000
+Data Scientist,Senior,Engineering,117000,99450,70200
+Data Scientist,Principal,Engineering,144000,122400,86400
+Data Scientist,Director,Engineering,180000,153000,108000
+DevOps Engineer,Junior,Engineering,72000,61200,43200
+DevOps Engineer,Mid,Engineering,90000,76500,54000
+DevOps Engineer,Senior,Engineering,117000,99450,70200
+DevOps Engineer,Principal,Engineering,144000,122400,86400
+DevOps Engineer,Director,Engineering,180000,153000,108000
+Account Executive,Junior,Sales,56000,47600,33600
+Account Executive,Mid,Sales,70000,59500,42000
+Account Executive,Senior,Sales,91000,77350,54600
+Account Executive,Principal,Sales,112000,95200,67200
+Account Executive,Director,Sales,140000,119000,84000
+Sales Development Rep,Junior,Sales,56000,47600,33600
+Sales Development Rep,Mid,Sales,70000,59500,42000
+Sales Development Rep,Senior,Sales,91000,77350,54600
+Sales Development Rep,Principal,Sales,112000,95200,67200
+Sales Development Rep,Director,Sales,140000,119000,84000
+Product Manager,Junior,Product,80000,68000,48000
+Product Manager,Mid,Product,100000,85000,60000
+Product Manager,Senior,Product,130000,110500,78000
+Product Manager,Principal,Product,160000,136000,96000
+Product Manager,Director,Product,200000,170000,120000
+UX Designer,Junior,Product,80000,68000,48000
+UX Designer,Mid,Product,100000,85000,60000
+UX Designer,Senior,Product,130000,110500,78000
+UX Designer,Principal,Product,160000,136000,96000
+UX Designer,Director,Product,200000,170000,120000
+HRBP,Junior,HR,48000,40800,28800
+HRBP,Mid,HR,60000,51000,36000
+HRBP,Senior,HR,78000,66300,46800
+HRBP,Principal,HR,96000,81600,57600
+HRBP,Director,HR,120000,102000,72000
+Recruiter,Junior,HR,48000,40800,28800
+Recruiter,Mid,HR,60000,51000,36000
+Recruiter,Senior,HR,78000,66300,46800
+Recruiter,Principal,HR,96000,81600,57600
+Recruiter,Director,HR,120000,102000,72000
+L&D Specialist,Junior,HR,48000,40800,28800
+L&D Specialist,Mid,HR,60000,51000,36000
+L&D Specialist,Senior,HR,78000,66300,46800
+L&D Specialist,Principal,HR,96000,81600,57600
+L&D Specialist,Director,HR,120000,102000,72000
+Financial Analyst,Junior,Finance,60000,51000,36000
+Financial Analyst,Mid,Finance,75000,63750,45000
+Financial Analyst,Senior,Finance,97500,82875,58500
+Financial Analyst,Principal,Finance,120000,102000,72000
+Financial Analyst,Director,Finance,150000,127500,90000
+Accountant,Junior,Finance,60000,51000,36000
+Accountant,Mid,Finance,75000,63750,45000
+Accountant,Senior,Finance,97500,82875,58500
+Accountant,Principal,Finance,120000,102000,72000
+Accountant,Director,Finance,150000,127500,90000

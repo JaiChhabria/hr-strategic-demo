@@ -1,0 +1,451 @@
+Employee_ID,Name,Business_Unit,Department,Role,Level,Salary,Compa_Ratio,Successor_Status
+1001,Melanie Bowman DDS,APAC,Product,Product Manager,Mid,54513,0.96,N/A
+1002,Courtney Rivers,APAC,Engineering,Data Scientist,Director,109953,0.92,Vacant
+1003,Tina Blankenship,APAC,Sales,Account Executive,Senior,52933,1.14,N/A
+1004,Kenneth Miller,APAC,Sales,Account Executive,Junior,36855,1.1,N/A
+1005,Barry Butler,APAC,Engineering,DevOps Engineer,Senior,72090,1.1,N/A
+1006,Derek Caldwell,APAC,Product,Product Manager,Mid,58834,1.13,N/A
+1007,Benjamin Miller,EMEA,Engineering,DevOps Engineer,Senior,101794,0.97,N/A
+1008,Julie Mays,EMEA,Sales,Account Executive,Senior,83680,1.02,N/A
+1009,Joshua Mcdowell,EMEA,Sales,Account Executive,Mid,57220,0.95,N/A
+1010,John Ballard,APAC,Engineering,Data Scientist,Mid,52733,0.92,N/A
+1011,James Sherman,APAC,HR,L&D Specialist,Senior,44025,0.94,N/A
+1012,Robert Lopez,North America,Sales,Sales Development Rep,Junior,61156,0.86,N/A
+1013,Mrs. Tara Robinson MD,APAC,HR,L&D Specialist,Mid,35787,0.92,N/A
+1014,Cody Jackson,APAC,HR,HRBP,Senior,42823,0.98,N/A
+1015,Luis Lee,North America,Product,UX Designer,Mid,107605,1.04,N/A
+1016,Melinda Krueger,North America,Product,UX Designer,Mid,107146,1.07,N/A
+1017,Amy Mcmillan,EMEA,Engineering,DevOps Engineer,Principal,125987,0.89,Vacant
+1018,Heather Jones,North America,Sales,Sales Development Rep,Mid,63515,0.94,N/A
+1019,Patricia Walton,North America,HR,HRBP,Mid,59980,1.11,N/A
+1020,Katie Garrison,North America,Finance,Financial Analyst,Mid,81756,1.13,N/A
+1021,Justin Thomas,EMEA,Sales,Sales Development Rep,Mid,63684,0.9,N/A
+1022,Cameron Drake,North America,Product,Product Manager,Mid,100868,1.09,N/A
+1023,Deanna Harris,EMEA,Finance,Financial Analyst,Senior,89890,1.09,N/A
+1024,Rachel Phillips MD,North America,Product,UX Designer,Principal,163657,0.94,Defined
+1025,Robert Campbell,North America,Engineering,Data Scientist,Junior,73019,0.89,N/A
+1026,Cynthia Bradshaw,EMEA,Engineering,Data Scientist,Junior,60790,0.96,N/A
+1027,Christina Davenport,North America,Sales,Sales Development Rep,Mid,68106,1.03,N/A
+1028,Timothy Brown,EMEA,Finance,Accountant,Principal,108772,0.97,Defined
+1029,Samuel Jacobs,APAC,Finance,Financial Analyst,Mid,48377,0.99,N/A
+1030,Kyle Hanna,APAC,Product,UX Designer,Junior,48988,1.11,N/A
+1031,Jeremiah Mosley,EMEA,Finance,Financial Analyst,Principal,106304,1.02,Defined
+1032,Hunter Bryant,EMEA,HR,L&D Specialist,Junior,42453,1.03,N/A
+1033,Dr. Makayla Noble MD,EMEA,Product,Product Manager,Junior,73221,0.94,N/A
+1034,Ronald Forbes,EMEA,HR,Recruiter,Mid,48908,0.95,N/A
+1035,Lisa Evans PhD,EMEA,Sales,Sales Development Rep,Junior,43093,0.97,N/A
+1036,Kara Blanchard,EMEA,Product,UX Designer,Mid,82509,0.87,N/A
+1037,Jennifer Davis,APAC,Finance,Financial Analyst,Junior,33969,1.07,N/A
+1038,Courtney Flynn,North America,Engineering,Data Scientist,Principal,152812,0.87,Vacant
+1039,Shelley Church,APAC,HR,HRBP,Mid,34131,1.01,N/A
+1040,Charles Wolfe,APAC,Finance,Financial Analyst,Principal,75034,0.97,Defined
+1041,Mark Washington,North America,Product,Product Manager,Principal,166747,1.02,Defined
+1042,Jeffrey Allen,APAC,HR,L&D Specialist,Principal,58698,0.95,Vacant
+1043,Todd Morrison,APAC,Sales,Account Executive,Senior,59131,1.14,N/A
+1044,Jacqueline Henderson,EMEA,Product,UX Designer,Principal,140293,1.08,Vacant
+1045,John Dickerson,North America,HR,Recruiter,Senior,72969,1.15,N/A
+1046,Rhonda Davis,EMEA,Sales,Account Executive,Senior,77472,1.06,N/A
+1047,Rebecca Ward,EMEA,Engineering,Software Engineer,Principal,112152,0.91,Vacant
+1048,Emily Turner,North America,Finance,Financial Analyst,Senior,88345,1.0,N/A
+1049,Bradley Johnson,APAC,Finance,Accountant,Mid,44479,1.08,N/A
+1050,Jason Cook,North America,Product,Product Manager,Mid,106053,0.86,N/A
+1051,Christopher Ballard,EMEA,Engineering,Software Engineer,Mid,71814,1.04,N/A
+1052,Larry Contreras,EMEA,Sales,Account Executive,Mid,62417,1.09,N/A
+1053,Abigail Adams,North America,HR,Recruiter,Principal,94577,1.14,Defined
+1054,Melinda Green,North America,Product,UX Designer,Mid,108498,1.06,N/A
+1055,Bailey White,North America,HR,L&D Specialist,Mid,60978,1.04,N/A
+1056,Christian Love,APAC,Product,Product Manager,Senior,79079,0.95,N/A
+1057,Donald Mcguire,North America,Sales,Account Executive,Mid,75739,0.9,N/A
+1058,Richard Cole,EMEA,HR,Recruiter,Senior,72182,0.96,N/A
+1059,Mario Wright,North America,Product,Product Manager,Junior,77547,0.86,N/A
+1060,Lori Mullins,APAC,Sales,Sales Development Rep,Junior,32523,0.96,N/A
+1061,Jeffrey Russo,North America,Product,UX Designer,Junior,87461,0.91,N/A
+1062,Sean Johnson,EMEA,HR,Recruiter,Mid,50512,1.11,N/A
+1063,Leonard Ramirez,North America,HR,Recruiter,Mid,63278,0.86,N/A
+1064,Charles Dickson,APAC,Sales,Account Executive,Mid,45158,1.03,N/A
+1065,Tiffany Moore,EMEA,Finance,Accountant,Senior,79948,1.04,N/A
+1066,Amy Johnson,North America,Finance,Accountant,Mid,76637,0.95,N/A
+1067,Samuel Johnson,APAC,Product,UX Designer,Senior,76287,1.06,N/A
+1068,Tammie Morgan,North America,Product,UX Designer,Junior,84760,0.91,N/A
+1069,Tiffany Sutton,APAC,Product,Product Manager,Mid,59361,0.89,N/A
+1070,Amy Morris,APAC,Engineering,Data Scientist,Junior,39549,0.87,N/A
+1071,William Whitaker,EMEA,Product,UX Designer,Junior,66658,0.94,N/A
+1072,Dawn Bryan,APAC,HR,L&D Specialist,Principal,54232,1.09,Vacant
+1073,Anthony Davis,North America,Product,Product Manager,Senior,122562,1.0,N/A
+1074,Jennifer Keller,APAC,Product,UX Designer,Mid,63432,0.99,N/A
+1075,Jessica Lang,North America,Finance,Accountant,Principal,115697,1.11,Defined
+1076,Michelle Hebert,North America,Product,UX Designer,Senior,137777,1.01,N/A
+1077,Stephanie Campbell,EMEA,Engineering,DevOps Engineer,Director,163086,0.97,Defined
+1078,Dennis Roth,North America,Sales,Sales Development Rep,Mid,67543,1.08,N/A
+1079,David Nunez,EMEA,Product,UX Designer,Junior,72602,1.14,N/A
+1080,Joseph James,EMEA,Finance,Accountant,Mid,67114,1.15,N/A
+1081,Caroline Zimmerman,EMEA,Sales,Account Executive,Mid,65400,0.92,N/A
+1082,Luis Zamora,APAC,Engineering,Data Scientist,Junior,45013,1.07,N/A
+1083,Max Hahn,APAC,Finance,Accountant,Junior,33870,0.95,N/A
+1084,Raymond Humphrey,APAC,Engineering,DevOps Engineer,Junior,45586,0.91,N/A
+1085,Nicole Horne,APAC,HR,HRBP,Senior,47356,0.94,N/A
+1086,Bradley Watts,EMEA,Finance,Financial Analyst,Director,137291,0.98,Defined
+1087,Mary Rios,North America,Engineering,DevOps Engineer,Mid,92504,0.88,N/A
+1088,Jason Grant,North America,Product,UX Designer,Mid,108551,1.1,N/A
+1089,Susan Clark,APAC,HR,L&D Specialist,Mid,38300,0.94,N/A
+1090,Mario Cole,North America,Sales,Account Executive,Senior,86923,1.0,N/A
+1091,Jesse Miller,APAC,Finance,Financial Analyst,Junior,34308,1.08,N/A
+1092,Raymond Bishop,North America,HR,Recruiter,Senior,83209,1.13,N/A
+1093,Terry Sheppard,North America,HR,HRBP,Mid,62920,1.09,N/A
+1094,Yvonne Martinez,APAC,Product,Product Manager,Mid,63266,0.92,N/A
+1095,Wesley Williams,North America,HR,HRBP,Mid,55766,0.89,N/A
+1096,Kimberly Mendoza,APAC,Finance,Financial Analyst,Mid,48469,1.0,N/A
+1097,Robert Bell,North America,Product,UX Designer,Senior,126111,0.91,N/A
+1098,Kendra Hill,North America,Sales,Account Executive,Senior,91195,1.0,N/A
+1099,Megan Barnes,APAC,HR,Recruiter,Junior,27894,0.86,N/A
+1100,Manuel Braun,APAC,Sales,Sales Development Rep,Mid,40944,1.03,N/A
+1101,Ms. Danielle Franklin PhD,APAC,HR,Recruiter,Mid,34324,1.13,N/A
+1102,Tyler Lynch,North America,Finance,Financial Analyst,Senior,105981,0.87,N/A
+1103,Mary Porter,North America,Product,UX Designer,Mid,97926,1.06,N/A
+1104,Michelle Lee,North America,Engineering,DevOps Engineer,Mid,92266,0.9,N/A
+1105,Cody Martin,North America,Engineering,Data Scientist,Senior,108888,0.96,N/A
+1106,Sherri Wilkinson,APAC,Finance,Accountant,Junior,36191,0.9,N/A
+1107,Caroline Greer,APAC,Engineering,Data Scientist,Mid,53759,1.01,N/A
+1108,Thomas Mayer,North America,Engineering,Data Scientist,Mid,89782,1.14,N/A
+1109,Steven Johnson,APAC,HR,HRBP,Mid,37726,0.95,N/A
+1110,Leslie Mathews,North America,Sales,Sales Development Rep,Junior,54326,0.93,N/A
+1111,Samuel Macias,APAC,Engineering,Data Scientist,Junior,39980,0.9,N/A
+1112,Jim Winters,EMEA,Engineering,Software Engineer,Junior,59363,1.04,N/A
+1113,Melissa Mcdonald,APAC,Engineering,Data Scientist,Junior,41522,1.13,N/A
+1114,Norma Simmons,APAC,HR,Recruiter,Mid,38557,1.04,N/A
+1115,Troy Romero,APAC,HR,HRBP,Mid,36360,0.89,N/A
+1116,Scott Lyons,APAC,Product,UX Designer,Principal,97825,0.91,Vacant
+1117,Heather Smith,EMEA,Product,Product Manager,Senior,114939,0.96,N/A
+1118,Monica Rodriguez,EMEA,Sales,Account Executive,Junior,43026,0.9,N/A
+1119,Margaret Mendoza,APAC,Engineering,Software Engineer,Mid,53210,1.12,N/A
+1120,Barbara Parsons,EMEA,Product,Product Manager,Mid,82493,1.08,N/A
+1121,Jeffrey Brown,North America,Engineering,Data Scientist,Mid,81385,0.99,N/A
+1122,Rachel Petersen,APAC,Product,UX Designer,Principal,90843,0.9,Defined
+1123,George Yang,North America,Finance,Financial Analyst,Mid,72560,0.9,N/A
+1124,Mary White,North America,Sales,Account Executive,Senior,93063,0.92,N/A
+1125,Heather Lindsey,EMEA,Engineering,DevOps Engineer,Mid,77535,1.06,N/A
+1126,Brittany Mckenzie,APAC,Finance,Accountant,Senior,59036,1.02,N/A
+1127,William Miller,North America,Finance,Accountant,Mid,72934,0.99,N/A
+1128,Dylan Chavez,North America,Product,UX Designer,Mid,95639,0.86,N/A
+1129,Eric Johnston,North America,Engineering,Software Engineer,Senior,119120,1.14,N/A
+1130,Michael Russell,APAC,Sales,Sales Development Rep,Junior,33297,0.9,N/A
+1131,Jennifer Schneider,North America,Engineering,Software Engineer,Senior,127562,1.03,N/A
+1132,Steven Peck,EMEA,Engineering,Software Engineer,Mid,81806,1.03,N/A
+1133,William Webb,APAC,Engineering,DevOps Engineer,Mid,55380,1.05,N/A
+1134,Jennifer Figueroa,APAC,HR,L&D Specialist,Senior,50252,1.09,N/A
+1135,Dr. Anita Cox MD,North America,Product,Product Manager,Senior,138514,1.1,N/A
+1136,Christopher Ramirez,APAC,Product,UX Designer,Junior,52226,0.98,N/A
+1137,Aaron Johnson,APAC,Product,Product Manager,Junior,46761,1.04,N/A
+1138,Gregory Hatfield,North America,Sales,Sales Development Rep,Principal,109497,0.87,Vacant
+1139,Tamara Martinez,APAC,HR,Recruiter,Junior,28574,0.94,N/A
+1140,Mrs. Amanda Bailey MD,EMEA,Finance,Financial Analyst,Senior,80785,1.15,N/A
+1141,Charles Simmons,APAC,Finance,Accountant,Mid,42780,1.15,N/A
+1142,Julia Reeves,APAC,Finance,Financial Analyst,Junior,37064,1.05,N/A
+1143,Matthew Park,North America,HR,HRBP,Mid,54702,1.12,N/A
+1144,Russell Kim,APAC,Sales,Sales Development Rep,Senior,51253,1.12,N/A
+1145,George Church,APAC,Product,Product Manager,Mid,62243,0.96,N/A
+1146,Mason Beltran,North America,Finance,Financial Analyst,Mid,71120,0.85,N/A
+1147,Mary Anderson,North America,Sales,Account Executive,Principal,121668,0.88,Defined
+1148,Elizabeth Bennett,North America,HR,Recruiter,Senior,79669,0.94,N/A
+1149,Jaclyn Smith,APAC,Engineering,DevOps Engineer,Mid,52027,0.86,N/A
+1150,Grace Ramsey,EMEA,HR,HRBP,Senior,60459,1.06,N/A
+1151,Scott Bennett,APAC,Sales,Sales Development Rep,Junior,34433,0.96,N/A
+1152,Robert Kent,North America,Engineering,Data Scientist,Senior,115526,1.02,N/A
+1153,Tiffany Nolan,North America,HR,Recruiter,Junior,51915,0.97,N/A
+1154,Kristin Martin,EMEA,Sales,Sales Development Rep,Junior,47368,0.89,N/A
+1155,Mary Smith,APAC,Engineering,Data Scientist,Mid,54492,0.92,N/A
+1156,Courtney Harding,North America,HR,Recruiter,Mid,60092,1.11,N/A
+1157,Lorraine Austin,EMEA,Product,UX Designer,Principal,126106,0.89,Vacant
+1158,Samantha Flynn,APAC,Engineering,Software Engineer,Mid,51961,1.07,N/A
+1159,Alicia Cruz,APAC,Finance,Financial Analyst,Mid,42994,1.15,N/A
+1160,James Calderon,EMEA,Finance,Accountant,Junior,50501,1.14,N/A
+1161,Matthew Warner,EMEA,Product,Product Manager,Senior,106764,1.02,N/A
+1162,Anthony Wallace,APAC,Sales,Sales Development Rep,Junior,30456,0.86,N/A
+1163,David Montgomery,EMEA,Finance,Financial Analyst,Mid,62336,1.02,N/A
+1164,Taylor Newman,APAC,Finance,Financial Analyst,Senior,53936,0.99,N/A
+1165,Felicia Smith,APAC,HR,L&D Specialist,Junior,29265,1.15,N/A
+1166,Stephen Hall,EMEA,Sales,Sales Development Rep,Mid,63219,1.0,N/A
+1167,Ashley Snow,EMEA,Product,UX Designer,Senior,118944,0.87,N/A
+1168,David Pope,North America,Finance,Financial Analyst,Principal,122489,0.93,Vacant
+1169,Dylan Rivera,EMEA,Product,UX Designer,Senior,113881,0.92,N/A
+1170,Leslie Harris,EMEA,Finance,Accountant,Junior,50884,1.08,N/A
+1171,Louis Hernandez,EMEA,Engineering,Software Engineer,Mid,74190,0.93,N/A
+1172,Brent Collins,APAC,Sales,Account Executive,Director,80541,1.08,Defined
+1173,Todd Ponce,APAC,Sales,Account Executive,Principal,65281,0.95,Vacant
+1174,Tyler Barry,EMEA,Engineering,Software Engineer,Mid,73259,0.97,N/A
+1175,Daniel Martinez,North America,Sales,Account Executive,Principal,122719,1.14,Defined
+1176,John Owens,APAC,Sales,Sales Development Rep,Senior,56217,0.99,N/A
+1177,Janet Stephens,EMEA,Product,UX Designer,Senior,107911,0.86,N/A
+1178,Rachel Navarro,EMEA,HR,Recruiter,Mid,48195,0.9,N/A
+1179,Mr. Adam West,APAC,Engineering,Software Engineer,Senior,67053,1.02,N/A
+1180,John Warren,EMEA,Sales,Sales Development Rep,Mid,58383,0.92,N/A
+1181,Sara Diaz,EMEA,Finance,Financial Analyst,Mid,69383,1.05,N/A
+1182,Michelle Johnson,North America,Engineering,Data Scientist,Mid,91931,1.12,N/A
+1183,Mr. Daniel Martin,APAC,HR,L&D Specialist,Mid,39080,1.13,N/A
+1184,Amber Cole,EMEA,Engineering,Software Engineer,Mid,82843,1.08,N/A
+1185,Timothy Taylor,EMEA,HR,Recruiter,Mid,48446,0.86,N/A
+1186,Robert Dorsey,EMEA,Product,UX Designer,Mid,85035,1.1,N/A
+1187,Kimberly Little,EMEA,Sales,Sales Development Rep,Mid,60978,0.94,N/A
+1188,Jennifer Watkins,North America,Engineering,Software Engineer,Principal,144474,0.91,Vacant
+1189,Mary Duncan,North America,Sales,Sales Development Rep,Director,141549,0.94,Vacant
+1190,Karen Meyer,EMEA,Finance,Financial Analyst,Principal,92861,1.02,Defined
+1191,Alexandria Blevins,North America,Sales,Account Executive,Senior,86039,1.08,N/A
+1192,Bobby Gonzalez,EMEA,HR,Recruiter,Senior,72747,1.02,N/A
+1193,Nicholas Jackson,APAC,HR,Recruiter,Mid,36640,0.87,N/A
+1194,Carly Graham,APAC,HR,HRBP,Principal,52480,0.94,Vacant
+1195,Francisco Burton,EMEA,Engineering,Data Scientist,Mid,76388,1.05,N/A
+1196,Sandra Adams,EMEA,Sales,Account Executive,Mid,59502,0.89,N/A
+1197,Marcus Webb,APAC,Finance,Accountant,Mid,47907,1.11,N/A
+1198,John Klein,North America,Sales,Account Executive,Senior,88581,0.94,N/A
+1199,Dr. Daniel Knox,North America,Sales,Account Executive,Director,141261,0.86,Defined
+1200,Kristin Gonzalez,EMEA,HR,Recruiter,Junior,43192,1.01,N/A
+1201,Brittany Brown,APAC,Engineering,Software Engineer,Mid,50594,0.88,N/A
+1202,Glenn Glass,EMEA,Product,Product Manager,Mid,90864,1.13,N/A
+1203,William Mullen,APAC,Product,UX Designer,Principal,101127,0.92,Vacant
+1204,Sherry Cunningham,EMEA,HR,Recruiter,Mid,50736,1.1,N/A
+1205,Natasha Cantrell,APAC,Product,Product Manager,Senior,78416,0.89,N/A
+1206,Daniel Levine,APAC,Finance,Accountant,Mid,46963,0.85,N/A
+1207,John Hudson,EMEA,HR,HRBP,Principal,84560,1.14,Vacant
+1208,Richard Reynolds,APAC,Finance,Financial Analyst,Mid,45562,1.1,N/A
+1209,Timothy Curry,North America,Product,UX Designer,Senior,121042,1.03,N/A
+1210,Laura Thompson,APAC,Sales,Account Executive,Senior,54749,0.89,N/A
+1211,John Davis,APAC,Sales,Sales Development Rep,Mid,44363,0.9,N/A
+1212,Danielle Choi,EMEA,HR,HRBP,Principal,78066,1.03,Defined
+1213,Bruce Parker,EMEA,Product,Product Manager,Mid,83541,1.14,N/A
+1214,Nicole Powell,North America,Finance,Financial Analyst,Senior,99632,1.13,N/A
+1215,Michael Barker,EMEA,Engineering,Software Engineer,Principal,122625,0.99,Defined
+1216,Hunter Robbins,APAC,Engineering,DevOps Engineer,Mid,55326,1.07,N/A
+1217,James Robinson,APAC,Sales,Sales Development Rep,Director,76270,1.12,Defined
+1218,Dakota French,EMEA,Sales,Sales Development Rep,Mid,56831,1.0,N/A
+1219,Helen Owens,North America,Engineering,Software Engineer,Senior,108876,1.11,N/A
+1220,Richard Bennett,EMEA,Finance,Accountant,Principal,98011,0.96,Defined
+1221,John Jacobs,North America,HR,HRBP,Senior,71778,1.06,N/A
+1222,Jason Graham,North America,Sales,Sales Development Rep,Mid,71271,0.92,N/A
+1223,Derrick Cortez,North America,Product,UX Designer,Mid,104849,1.08,N/A
+1224,Anthony Williams,North America,Product,UX Designer,Principal,155212,1.04,Defined
+1225,Tamara Warner,APAC,Product,Product Manager,Principal,104695,0.88,Defined
+1226,Breanna Holt,EMEA,Product,Product Manager,Mid,92628,1.02,N/A
+1227,Tiffany Walker,APAC,HR,HRBP,Senior,46335,1.05,N/A
+1228,Anthony Washington,APAC,HR,HRBP,Junior,29011,0.92,N/A
+1229,Anita Sherman,North America,HR,L&D Specialist,Junior,52440,1.11,N/A
+1230,Maria Frost,EMEA,HR,L&D Specialist,Junior,42065,1.09,N/A
+1231,Kimberly Campos,North America,Finance,Financial Analyst,Senior,92819,1.05,N/A
+1232,Anthony Lopez,APAC,Engineering,DevOps Engineer,Mid,55500,0.9,N/A
+1233,James Briggs,APAC,Engineering,Software Engineer,Mid,54224,0.97,N/A
+1234,Tanya Howard,APAC,HR,Recruiter,Junior,29402,1.0,N/A
+1235,Tiffany Silva,APAC,Sales,Sales Development Rep,Mid,39306,1.06,N/A
+1236,Hannah Bender,North America,HR,L&D Specialist,Mid,60717,0.95,N/A
+1237,Sharon Sanders,North America,Engineering,Data Scientist,Senior,123030,1.12,N/A
+1238,Danielle Meyer,EMEA,Sales,Sales Development Rep,Director,128272,0.86,Vacant
+1239,Sandra Bonilla,North America,Product,Product Manager,Senior,122655,0.86,N/A
+1240,Scott Gonzalez,North America,Sales,Sales Development Rep,Mid,65052,0.96,N/A
+1241,Joseph Roman,APAC,Sales,Account Executive,Mid,43921,0.94,N/A
+1242,James Miller,APAC,HR,HRBP,Junior,27623,0.97,N/A
+1243,Alex Wright,EMEA,Sales,Sales Development Rep,Senior,71436,1.06,N/A
+1244,April Aguilar,EMEA,HR,HRBP,Senior,65441,1.11,N/A
+1245,Megan Mann,APAC,HR,HRBP,Mid,33860,0.87,N/A
+1246,David Brady,APAC,Product,UX Designer,Director,122326,0.91,Defined
+1247,Jill Bennett,APAC,Engineering,Software Engineer,Mid,54929,1.06,N/A
+1248,Heather Lambert,APAC,Engineering,DevOps Engineer,Senior,69285,0.87,N/A
+1249,Tiffany Gross,North America,HR,L&D Specialist,Principal,100476,0.97,Vacant
+1250,Gary Bowers,EMEA,HR,L&D Specialist,Mid,51639,0.93,N/A
+1251,Rhonda Mercado,APAC,Finance,Accountant,Senior,59506,0.89,N/A
+1252,Catherine James,North America,Engineering,Software Engineer,Junior,66634,0.88,N/A
+1253,Anthony Cox,North America,Engineering,Data Scientist,Senior,124956,1.0,N/A
+1254,Erica Bishop,APAC,HR,L&D Specialist,Mid,36004,0.99,N/A
+1255,Mrs. Kimberly Chan,APAC,HR,HRBP,Mid,34233,1.14,N/A
+1256,Julian Hansen,EMEA,Finance,Accountant,Senior,74595,1.05,N/A
+1257,Mr. Christopher Wilson,EMEA,Finance,Accountant,Mid,59225,1.02,N/A
+1258,Daniel Romero,APAC,Product,Product Manager,Director,112942,1.01,Defined
+1259,Regina Watkins,APAC,HR,L&D Specialist,Senior,49396,1.07,N/A
+1260,Monica Ramirez,APAC,Finance,Financial Analyst,Junior,32736,0.96,N/A
+1261,Jessica Kelly,APAC,Sales,Account Executive,Senior,50815,0.94,N/A
+1262,Mrs. Elaine Monroe,EMEA,Sales,Account Executive,Principal,86180,0.94,Defined
+1263,Jon Kim,North America,Engineering,Data Scientist,Junior,66100,0.88,N/A
+1264,Brian Sims,APAC,Engineering,DevOps Engineer,Junior,42933,0.96,N/A
+1265,Michael Chang,EMEA,Engineering,Data Scientist,Mid,69131,0.96,N/A
+1266,Dr. Jessica Oliver,North America,Product,Product Manager,Mid,96065,1.0,N/A
+1267,Christopher Rosales,EMEA,Product,Product Manager,Mid,80146,1.01,N/A
+1268,John James,North America,Engineering,Software Engineer,Senior,121149,0.89,N/A
+1269,Robert Smith,North America,Finance,Accountant,Senior,106033,1.08,N/A
+1270,Michele Ware,APAC,Finance,Accountant,Junior,32889,0.98,N/A
+1271,Ryan Singh,APAC,HR,HRBP,Director,73404,0.94,Vacant
+1272,Kellie Reyes,EMEA,Finance,Accountant,Mid,62077,0.93,N/A
+1273,Jodi Walker,APAC,Sales,Sales Development Rep,Mid,43811,1.09,N/A
+1274,Timothy Tucker,APAC,Sales,Account Executive,Principal,66728,0.92,Defined
+1275,Terry Gomez,EMEA,Product,UX Designer,Mid,84372,1.1,N/A
+1276,Patrick Lopez,EMEA,Engineering,DevOps Engineer,Senior,95664,1.14,N/A
+1277,Zachary Brown,North America,HR,L&D Specialist,Director,120743,1.13,Defined
+1278,Devin Adams,EMEA,Product,Product Manager,Mid,83135,1.0,N/A
+1279,Andrew Davis,North America,Sales,Sales Development Rep,Mid,65111,0.93,N/A
+1280,Karen Williams,EMEA,HR,Recruiter,Mid,52952,1.08,N/A
+1281,Charlotte Kennedy,North America,Product,UX Designer,Director,181192,0.97,Defined
+1282,Thomas Dean,North America,Sales,Sales Development Rep,Mid,72277,1.0,N/A
+1283,James Garcia,APAC,Engineering,DevOps Engineer,Mid,50426,0.91,N/A
+1284,Dennis Colon,North America,Product,UX Designer,Mid,94212,0.96,N/A
+1285,James Wagner,APAC,Finance,Financial Analyst,Junior,37354,1.08,N/A
+1286,Andrew Ramos,EMEA,Sales,Account Executive,Director,118415,0.86,Defined
+1287,Shelia Ryan,APAC,Sales,Sales Development Rep,Mid,40063,0.91,N/A
+1288,Jack Lamb,EMEA,Product,UX Designer,Mid,88941,0.94,N/A
+1289,Robert Adams,APAC,Product,Product Manager,Mid,60980,1.06,N/A
+1290,Carol Ellis,APAC,Sales,Account Executive,Mid,44196,1.0,N/A
+1291,Tara Barrett,EMEA,Sales,Account Executive,Director,125247,0.95,Defined
+1292,Kimberly Malone,APAC,Product,Product Manager,Senior,82973,0.97,N/A
+1293,Jacqueline Pugh,North America,Product,Product Manager,Senior,130677,1.08,N/A
+1294,David Maldonado,EMEA,HR,Recruiter,Senior,68099,0.89,N/A
+1295,Donald Moreno,EMEA,Sales,Account Executive,Junior,50004,0.92,N/A
+1296,Justin Holmes,APAC,Product,Product Manager,Junior,50887,0.97,N/A
+1297,Alan Brown,APAC,Finance,Financial Analyst,Senior,61148,1.05,N/A
+1298,Wendy Curry,APAC,Engineering,DevOps Engineer,Junior,44876,1.14,N/A
+1299,Benjamin Douglas,EMEA,Engineering,Data Scientist,Senior,98510,1.03,N/A
+1300,Paul Clarke,EMEA,Finance,Financial Analyst,Senior,76645,1.03,N/A
+1301,Michael Baker,APAC,Product,UX Designer,Mid,60811,1.03,N/A
+1302,Reginald Mays,EMEA,Engineering,DevOps Engineer,Junior,62828,0.86,N/A
+1303,Katherine Cooper,EMEA,HR,L&D Specialist,Junior,37924,1.04,N/A
+1304,Jennifer Hess,APAC,Product,UX Designer,Mid,61687,0.89,N/A
+1305,Anthony Torres,APAC,HR,L&D Specialist,Mid,34916,1.02,N/A
+1306,Michael Howard,North America,Engineering,Data Scientist,Junior,78398,0.89,N/A
+1307,Jacqueline Moreno,North America,Product,UX Designer,Director,181274,1.13,Defined
+1308,Mark Carroll,APAC,Product,UX Designer,Principal,95032,1.14,Vacant
+1309,Deanna Garcia,APAC,Product,UX Designer,Junior,47057,1.02,N/A
+1310,James Turner,North America,Product,UX Designer,Junior,87502,1.12,N/A
+1311,Rachel Fernandez,EMEA,Product,UX Designer,Mid,85656,1.05,N/A
+1312,Christian Jones,APAC,Engineering,Software Engineer,Mid,50397,1.11,N/A
+1313,Tony Schroeder,EMEA,HR,HRBP,Mid,50400,1.09,N/A
+1314,Patrick Vasquez,North America,Engineering,Software Engineer,Senior,128673,1.13,N/A
+1315,Deanna Scott,EMEA,HR,L&D Specialist,Principal,75898,1.03,Vacant
+1316,Sonya Maddox,APAC,Engineering,Software Engineer,Junior,47296,0.97,N/A
+1317,Travis Phillips,APAC,Product,UX Designer,Senior,78930,1.01,N/A
+1318,Rebekah Coleman,North America,Engineering,DevOps Engineer,Senior,118453,1.07,N/A
+1319,Melissa Woods,North America,Product,Product Manager,Senior,132147,0.96,N/A
+1320,Jonathan Hill,North America,Engineering,Software Engineer,Mid,90529,1.08,N/A
+1321,Kathryn Mann,APAC,Product,UX Designer,Mid,58630,0.98,N/A
+1322,Cynthia Roberts,EMEA,HR,HRBP,Mid,50728,1.0,N/A
+1323,Jenna White,EMEA,Sales,Sales Development Rep,Mid,60081,1.04,N/A
+1324,Robert Villa,North America,Finance,Accountant,Mid,76089,1.09,N/A
+1325,Ronnie Huynh,APAC,Finance,Financial Analyst,Senior,57075,1.01,N/A
+1326,Parker Phelps,APAC,Engineering,DevOps Engineer,Principal,81981,0.88,Vacant
+1327,Mary Benitez,EMEA,HR,HRBP,Junior,40058,0.88,N/A
+1328,Amanda Lopez,EMEA,Sales,Sales Development Rep,Director,119835,0.89,Defined
+1329,Lucas Ross,EMEA,Finance,Accountant,Mid,66531,0.91,N/A
+1330,Jeremy Cortez,EMEA,Engineering,DevOps Engineer,Mid,74548,1.07,N/A
+1331,Jerry Molina,North America,HR,Recruiter,Mid,55139,0.91,N/A
+1332,Julian Odom,North America,Product,Product Manager,Junior,79550,0.95,N/A
+1333,Krista Lamb,EMEA,Engineering,DevOps Engineer,Junior,58998,1.11,N/A
+1334,Scott Lopez,APAC,Product,Product Manager,Principal,88817,1.04,Vacant
+1335,Jeff May,EMEA,Engineering,DevOps Engineer,Principal,132181,1.01,Defined
+1336,Mr. Keith Nguyen DDS,APAC,Finance,Accountant,Junior,34064,0.93,N/A
+1337,Jason Thomas,North America,Finance,Financial Analyst,Mid,68008,1.09,N/A
+1338,Jodi Chandler,EMEA,Product,Product Manager,Senior,113035,1.03,N/A
+1339,Kelly Hopkins,EMEA,Finance,Accountant,Mid,61966,0.94,N/A
+1340,Paul Rodriguez,EMEA,Product,Product Manager,Senior,100423,0.9,N/A
+1341,Jared Newton,APAC,Engineering,DevOps Engineer,Principal,79459,1.09,Vacant
+1342,Robert Johnson,North America,Engineering,DevOps Engineer,Mid,90699,0.95,N/A
+1343,Samuel Hall MD,EMEA,HR,HRBP,Senior,66628,0.92,N/A
+1344,David Oliver,North America,Engineering,Data Scientist,Junior,68134,0.94,N/A
+1345,Brenda Andrade,EMEA,Engineering,DevOps Engineer,Principal,130086,0.95,Vacant
+1346,Brian Davis,APAC,HR,Recruiter,Mid,34959,0.9,N/A
+1347,John Hill,APAC,HR,Recruiter,Mid,33272,0.93,N/A
+1348,Rebecca Walker,North America,Finance,Financial Analyst,Mid,78052,1.0,N/A
+1349,Maria Rodriguez,EMEA,HR,Recruiter,Senior,70883,1.0,N/A
+1350,Michelle Simon,North America,Sales,Sales Development Rep,Senior,85209,0.92,N/A
+1351,Ashley Gibson,APAC,HR,HRBP,Mid,34936,0.93,N/A
+1352,Michael Dennis,EMEA,Finance,Financial Analyst,Principal,99238,1.14,Defined
+1353,Dr. Russell Jacobs Jr.,North America,HR,HRBP,Senior,73345,0.92,N/A
+1354,Darlene Thompson,APAC,Engineering,Data Scientist,Mid,52036,1.0,N/A
+1355,Kenneth Jones,EMEA,Finance,Accountant,Mid,69109,1.07,N/A
+1356,Michael Hooper,EMEA,Engineering,Software Engineer,Mid,82038,1.04,N/A
+1357,Terry Tucker,APAC,Engineering,Data Scientist,Mid,51908,0.85,N/A
+1358,Elizabeth Mcdonald MD,APAC,Sales,Sales Development Rep,Senior,56723,0.91,N/A
+1359,Madison Joyce,North America,Engineering,Software Engineer,Mid,87053,1.07,N/A
+1360,Emily Jones,EMEA,Product,Product Manager,Principal,142331,1.07,Vacant
+1361,Karen Farrell,EMEA,Sales,Account Executive,Senior,71918,1.07,N/A
+1362,Robert Cruz,APAC,Product,UX Designer,Mid,59570,0.91,N/A
+1363,William Cole,APAC,Sales,Sales Development Rep,Mid,43625,0.96,N/A
+1364,John Pennington,EMEA,Finance,Accountant,Junior,55705,0.89,N/A
+1365,Janice Lam,EMEA,Product,UX Designer,Junior,64273,0.97,N/A
+1366,Rebecca Miller,North America,HR,Recruiter,Mid,59242,0.96,N/A
+1367,Jessica Barnes,North America,HR,HRBP,Mid,65795,1.12,N/A
+1368,Christina Johnson,EMEA,Sales,Account Executive,Mid,55819,1.01,N/A
+1369,Mikayla Cherry,APAC,HR,L&D Specialist,Mid,39590,1.01,N/A
+1370,Natalie Jones,EMEA,Sales,Sales Development Rep,Senior,71349,0.93,N/A
+1371,Terri Anderson,APAC,Sales,Sales Development Rep,Director,77544,0.89,Vacant
+1372,Chelsea Byrd MD,North America,Product,Product Manager,Director,210685,0.95,Defined
+1373,Michael White,North America,Product,UX Designer,Mid,109430,1.13,N/A
+1374,Stacy Morris,North America,HR,L&D Specialist,Mid,62930,0.96,N/A
+1375,Kayla Johnson,APAC,Engineering,Software Engineer,Junior,47055,0.94,N/A
+1376,Matthew Carter,APAC,HR,HRBP,Senior,48415,1.09,N/A
+1377,Julie Stevenson,EMEA,Engineering,Data Scientist,Senior,97017,0.88,N/A
+1378,Elizabeth Nguyen,North America,Product,Product Manager,Mid,94274,1.05,N/A
+1379,Pam Townsend,EMEA,Engineering,Data Scientist,Senior,95833,0.98,N/A
+1380,Mrs. Laura Young,North America,Finance,Financial Analyst,Mid,68603,0.85,N/A
+1381,Terry Escobar,EMEA,Product,UX Designer,Junior,62029,1.15,N/A
+1382,Brian Burgess,EMEA,Product,Product Manager,Mid,82334,1.02,N/A
+1383,Aaron Nguyen,APAC,Sales,Account Executive,Junior,34056,0.88,N/A
+1384,Natasha Anderson,EMEA,HR,HRBP,Mid,50515,1.11,N/A
+1385,Mrs. Caroline Baker,North America,Sales,Account Executive,Mid,73608,1.13,N/A
+1386,Scott Smith,EMEA,Finance,Financial Analyst,Principal,101159,1.03,Defined
+1387,Andrew Price,APAC,Engineering,Data Scientist,Mid,55844,1.1,N/A
+1388,Taylor Clayton,North America,Finance,Accountant,Mid,79973,0.89,N/A
+1389,George Griffin,APAC,Sales,Sales Development Rep,Senior,59291,1.09,N/A
+1390,Keith Caldwell,APAC,Engineering,Data Scientist,Senior,67576,0.92,N/A
+1391,Raymond Perkins,North America,Product,UX Designer,Principal,175537,0.85,Defined
+1392,Tiffany Watkins,APAC,HR,HRBP,Mid,38518,1.0,N/A
+1393,Jacob Baker,North America,Product,UX Designer,Senior,124312,0.92,N/A
+1394,Nicholas Ward,North America,Engineering,Data Scientist,Mid,87372,1.0,N/A
+1395,Phillip Kim,APAC,Sales,Account Executive,Principal,61991,0.94,Vacant
+1396,Eric Walker,APAC,Finance,Accountant,Senior,63269,0.99,N/A
+1397,Ronald Davis,EMEA,Sales,Sales Development Rep,Junior,47900,1.09,N/A
+1398,Darren Duncan,North America,HR,HRBP,Senior,80446,0.9,N/A
+1399,Marissa Hart,APAC,Product,Product Manager,Senior,79670,1.13,N/A
+1400,Erin Porter,EMEA,Finance,Accountant,Mid,67740,0.95,N/A
+1401,Natalie Kramer,EMEA,Sales,Sales Development Rep,Senior,72558,1.02,N/A
+1402,Kimberly Miller,APAC,Product,Product Manager,Junior,47407,1.13,N/A
+1403,William Mooney,APAC,HR,HRBP,Senior,48802,0.9,N/A
+1404,Sharon Smith,EMEA,Engineering,Data Scientist,Junior,64561,0.92,N/A
+1405,Anna Watts,APAC,Product,UX Designer,Junior,46481,1.03,N/A
+1406,Sharon Myers,EMEA,Engineering,Software Engineer,Mid,71449,1.14,N/A
+1407,Sally Herrera,North America,HR,Recruiter,Mid,57663,1.04,N/A
+1408,Renee Parks,North America,Finance,Accountant,Mid,69338,1.12,N/A
+1409,Mary Stanton DVM,EMEA,Sales,Sales Development Rep,Mid,63679,0.93,N/A
+1410,Chase Simmons,North America,Finance,Financial Analyst,Junior,57667,1.1,N/A
+1411,Justin Taylor,EMEA,HR,HRBP,Junior,44605,1.13,N/A
+1412,David Buckley,EMEA,HR,HRBP,Senior,70674,0.98,N/A
+1413,Theresa Miranda,North America,Engineering,Software Engineer,Senior,106330,1.06,N/A
+1414,Maria Watts,North America,HR,Recruiter,Director,116464,0.97,Vacant
+1415,Brittany Miller,North America,Product,UX Designer,Mid,93887,1.1,N/A
+1416,Janice Reed,North America,Product,Product Manager,Senior,141248,0.9,N/A
+1417,James Rodriguez,EMEA,HR,HRBP,Mid,50463,0.87,N/A
+1418,Alexandra Taylor,North America,Engineering,Data Scientist,Mid,94063,1.07,N/A
+1419,Todd Hart,EMEA,Finance,Financial Analyst,Mid,68636,1.09,N/A
+1420,Jason Duke,EMEA,Engineering,DevOps Engineer,Mid,81662,1.13,N/A
+1421,Christopher Tanner,North America,Product,Product Manager,Junior,84848,0.91,N/A
+1422,Patricia Miller,APAC,Sales,Sales Development Rep,Mid,40575,1.12,N/A
+1423,Nicholas Griffin,APAC,Finance,Accountant,Mid,41898,1.09,N/A
+1424,Brandy Brooks,North America,HR,Recruiter,Mid,55181,0.86,N/A
+1425,Nathan Hayden,North America,Product,Product Manager,Mid,103006,1.05,N/A
+1426,Melissa Rowland,North America,Engineering,Data Scientist,Mid,85173,0.93,N/A
+1427,Stephanie Williams,EMEA,Sales,Sales Development Rep,Mid,62036,1.09,N/A
+1428,Eric Jones,EMEA,Sales,Sales Development Rep,Senior,70357,1.12,N/A
+1429,Kimberly Higgins,North America,Sales,Account Executive,Junior,54914,1.06,N/A
+1430,John Hunt,North America,Product,UX Designer,Senior,137211,1.12,N/A
+1431,Shannon Walker,EMEA,Finance,Financial Analyst,Mid,68158,0.91,N/A
+1432,Brenda Ross,APAC,Engineering,Software Engineer,Mid,51406,0.89,N/A
+1433,Gary Walton,North America,Finance,Accountant,Junior,54655,0.93,N/A
+1434,Carolyn Moore,EMEA,Sales,Sales Development Rep,Senior,79338,1.0,N/A
+1435,Melissa Webb,EMEA,HR,Recruiter,Mid,47725,0.96,N/A
+1436,Sabrina Miller,North America,Engineering,Data Scientist,Mid,95650,1.1,N/A
+1437,Anthony Russell,APAC,Engineering,DevOps Engineer,Mid,52376,0.94,N/A
+1438,John Hill,APAC,Finance,Financial Analyst,Mid,48441,0.96,N/A
+1439,Madison Patrick,North America,Finance,Accountant,Senior,107022,1.05,N/A
+1440,Elizabeth Holden,APAC,HR,Recruiter,Junior,27024,0.92,N/A
+1441,Marcus Byrd,APAC,Finance,Accountant,Junior,38692,0.99,N/A
+1442,Haley Bailey,North America,Engineering,Software Engineer,Mid,87217,1.06,N/A
+1443,Brittany Miller,EMEA,Engineering,Data Scientist,Senior,102824,0.95,N/A
+1444,Stacy Mcclure,EMEA,Sales,Account Executive,Mid,64255,0.97,N/A
+1445,James Holder,EMEA,Product,UX Designer,Senior,101655,0.96,N/A
+1446,Evelyn Stephens,APAC,Finance,Accountant,Senior,63661,1.14,N/A
+1447,Christopher Lucas,EMEA,Sales,Sales Development Rep,Senior,72974,0.96,N/A
+1448,Alejandra Jones,EMEA,HR,L&D Specialist,Director,94387,1.08,Defined
+1449,Christopher Tucker,EMEA,Finance,Accountant,Senior,84386,1.15,N/A
+1450,Keith Smith,APAC,Sales,Sales Development Rep,Junior,34687,1.12,N/A
